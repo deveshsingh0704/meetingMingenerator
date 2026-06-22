@@ -1,0 +1,10 @@
+node_modules
+.env
+dist
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+meeting-minutes-generato-fb4e3-firebase-adminsdk-fbsvc-d676a2c265.json
+firebase-key.json
+VIVA_DOCUMENTATION.md
